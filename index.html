@@ -18,11 +18,13 @@ footer{font-size:.88rem;border-top:1px solid #415379;margin-top:3rem;padding-top
 <h1>Aetheris</h1>
 <p>An independent C++20 client and launcher project for Minecraft Java Edition Beta 1.7.3.</p></header>
 <h2>What the project does</h2>
-<p>The project aims to preserve Beta gameplay and compatibility with original Beta servers. The client uses Vulkan on Windows and Android, with optional path tracing on Windows.</p>
-<h2>Why the project needs account access</h2>
-<p>The intended sign-in flow uses Microsoft accounts and Minecraft services to verify Java Edition ownership and retrieve the signed-in player's profile and skin. The project is seeking API access to test this flow.</p>
-<h2>Current status</h2>
-<p>The development build supports local play without sign-in and testing with offline-mode Beta servers. It does not yet require verified ownership before play. No client downloads, game assets or source code are provided here.</p>
+<p>Aetheris is a native C++ port for Windows and Android with a Windows launcher. It targets Beta 1.7.3 gameplay and server compatibility, with Vulkan rendering and optional voice chat.</p>
+<h2>Account access</h2>
+<p>Players sign in on Microsoft's website using a device code. Aetheris uses Xbox Live, XSTS and Minecraft services to check Java Edition ownership, retrieve the player's profile and skin, and authenticate supported multiplayer sessions. Aetheris does not ask for Microsoft passwords.</p>
+<h2>Two private builds share one application ID</h2>
+<p><strong>Build 2 (ownership review).</strong> The launcher and clients require a verified Java Edition account for gameplay. This includes singleplayer, direct client launches and connections to offline-mode servers. Saved credentials must be verified online again at launch. Account checks have been tested with simulated responses. Live verification is pending API approval.</p>
+<p><strong>Build 1 (private testing).</strong> Sign-in is optional. Local profiles can play without verified ownership. Private Android test packages have included game and audio resources. Build 2 keeps those packs separate.</p>
+<p>This site offers no client downloads, game assets or source code.</p>
 <footer>This is an unofficial project. It is not affiliated with or endorsed by Mojang or Microsoft.</footer>
 </main>
 </html>
